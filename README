@@ -1,0 +1,18 @@
+# Missing Person Identification
+
+## Description
+A machine learning-based system to identify missing persons using face recognition.
+
+## Tech Stack
+- Python
+- OpenCV
+- Machine Learning
+
+## Features
+- Detect faces
+- Match with database
+- Identify missing persons
+
+## How to Run
+1. Install dependencies
+2. Run main.py
